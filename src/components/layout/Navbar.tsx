@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Command, Download } from "lucide-react";
 import { navLinks, personalInfo } from "@/lib/data";
 import { CommandPalette } from "./CommandPalette";
+import { ThemeToggle } from "./ThemeToggle";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -110,6 +111,9 @@ export function Navbar() {
 
             {/* Right actions */}
             <div className="flex items-center gap-2">
+              {/* Theme toggle */}
+              <ThemeToggle />
+
               {/* Command palette button */}
               <button
                 onClick={openCmd}

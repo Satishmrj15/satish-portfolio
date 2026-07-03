@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { ThemeProvider } from "@/components/providers/ThemeProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -88,12 +89,38 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
         <link rel="icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta name="theme-color" content="#070d1a" />
+        {/* Light-mode overrides injected raw so they bypass Tailwind/PostCSS
+            tree-shaking of escaped utility selectors. */}
+        <style
+          dangerouslySetInnerHTML={{
+            __html: `
+html.light body { background: #f6f8fc; color: #0b1120; }
+html.light .text-white { color: #0b1120 !important; }
+html.light .text-slate-200 { color: #1e293b !important; }
+html.light .text-slate-300 { color: #334155 !important; }
+html.light .text-slate-400 { color: #475569 !important; }
+html.light .text-slate-500 { color: #64748b !important; }
+html.light .text-slate-600 { color: #8a97a8 !important; }
+html.light .bg-\\[\\#070d1a\\] { background-color: #f6f8fc !important; }
+html.light .bg-\\[\\#060a14\\] { background-color: #f6f8fc !important; }
+html.light [class*="border-white/"] { border-color: rgba(2,6,23,0.1) !important; }
+html.light [class*="bg-white/"] { background-color: rgba(2,6,23,0.04) !important; }
+html.light .glass, html.light .glass-nav { background: rgba(255,255,255,0.78) !important; border-color: rgba(2,6,23,0.08) !important; }
+html.light .ai-chip { color: #334155 !important; background: rgba(255,255,255,0.85) !important; }
+html.light .chip, html.light .skill-pill { color: #334155 !important; }
+html.light .btn-ghost { color: #0b1120 !important; }
+html.light .section-tag, html.light .eyebrow { color: #2563eb !important; }
+html.light ::-webkit-scrollbar-track { background: #e6ebf3 !important; }
+`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -125,7 +152,9 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <ThemeProvider>{children}</ThemeProvider>
+      </body>
     </html>
   );
 }

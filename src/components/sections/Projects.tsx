@@ -9,12 +9,12 @@ import { cn } from "@/lib/utils";
 
 const categories = [
   "All",
-  "CRM / SaaS",
   "CRM / Real Estate",
-  "AI / SaaS",
+  "HRMS / SaaS",
+  "E-Commerce",
   "AI / AgriTech",
   "Healthcare / SaaS",
-  "Web / Frontend",
+  "Marketplace",
   "API / Backend",
 ];
 
@@ -38,6 +38,11 @@ const colorConfig: Record<string, { gradient: string; glow: string; badge: strin
     gradient: "from-cyan-500/10 to-cyan-600/5",
     glow: "hover:shadow-[0_20px_60px_rgba(0,0,0,0.5),0_0_30px_rgba(34,211,238,0.1)]",
     badge: "badge-cyan",
+  },
+  amber: {
+    gradient: "from-amber-500/10 to-orange-500/5",
+    glow: "hover:shadow-[0_20px_60px_rgba(0,0,0,0.5),0_0_30px_rgba(251,191,36,0.1)]",
+    badge: "badge-amber",
   },
   orange: {
     gradient: "from-orange-500/10 to-orange-600/5",
@@ -114,7 +119,7 @@ export function Projects() {
                   )}
                 >
                   {/* Header gradient */}
-                  <div className={cn("h-1.5 bg-gradient-to-r", project.color === "green" ? "from-green-500 to-emerald-400" : project.color === "blue" ? "from-blue-500 to-cyan-400" : project.color === "purple" ? "from-purple-500 to-pink-400" : project.color === "cyan" ? "from-cyan-500 to-teal-400" : "from-orange-500 to-yellow-400")} />
+                  <div className={cn("h-1.5 bg-gradient-to-r", project.color === "green" ? "from-green-500 to-emerald-400" : project.color === "blue" ? "from-blue-500 to-cyan-400" : project.color === "purple" ? "from-purple-500 to-pink-400" : project.color === "cyan" ? "from-cyan-500 to-teal-400" : project.color === "amber" ? "from-amber-500 to-orange-400" : "from-orange-500 to-yellow-400")} />
 
                   <div className="p-6">
                     {/* Top row */}
@@ -129,6 +134,16 @@ export function Projects() {
                           )}
                         </div>
                         <p className="text-sm text-slate-500">{project.subtitle}</p>
+                        {project.client && (
+                          <div className="mt-2 flex items-center gap-1.5 text-[11px] font-medium text-slate-400">
+                            {project.countryCode && (
+                              <span className="inline-flex items-center justify-center px-1.5 py-0.5 rounded bg-white/6 border border-white/10 text-[9px] font-bold tracking-wider text-slate-300">
+                                {project.countryCode}
+                              </span>
+                            )}
+                            <span>{project.country ? `${project.client} · ${project.country}` : project.client}</span>
+                          </div>
+                        )}
                       </div>
                       <div className="flex items-center gap-2">
                         <span className={cn(

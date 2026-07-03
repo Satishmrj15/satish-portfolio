@@ -23,7 +23,7 @@ export function SectionHeading({
   const isCenter = align === "center";
 
   return (
-    <div className={cn("mb-16", isCenter && "text-center", className)}>
+    <div className={cn("mb-10", isCenter && "text-center", className)}>
       {tag && (
         <motion.div
           initial={{ opacity: 0, y: 10 }}

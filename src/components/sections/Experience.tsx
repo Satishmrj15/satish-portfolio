@@ -37,7 +37,7 @@ export function Experience() {
           tag="Career Journey"
           title="Work"
           titleHighlight="Experience"
-          description="5+ years at Augurs Technologies. Promoted 3 times — PHP Executive → Senior Engineer → Full Stack AI Developer."
+          description="5+ years building production software for clients across France, Italy, Canada & the UK. Promoted 3 times — PHP Executive → Senior Engineer → Full Stack Developer."
         />
 
         {/* Promotion banner */}
@@ -45,16 +45,35 @@ export function Experience() {
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="flex items-center gap-3 mb-12 p-4 rounded-2xl bg-gradient-to-r from-blue-500/10 to-purple-500/10 border border-blue-500/20"
+          className="mb-12 p-5 rounded-2xl bg-gradient-to-r from-blue-500/10 to-purple-500/10 border border-blue-500/20"
         >
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center flex-shrink-0">
-            <TrendingUp size={18} className="text-white" />
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center flex-shrink-0">
+              <TrendingUp size={18} className="text-white" />
+            </div>
+            <div>
+              <p className="text-white text-sm font-semibold">3× Internal Promotions in 5 Years</p>
+              <p className="text-slate-400 text-xs mt-0.5">
+                PHP Executive → Senior Software Engineer → Full Stack Developer
+              </p>
+            </div>
           </div>
-          <div>
-            <p className="text-white text-sm font-semibold">3x Internal Promotions in 5 Years</p>
-            <p className="text-slate-400 text-xs mt-0.5">
-              PHP Executive → Senior Software Engineer → Full Stack Developer (AI) at Augurs Technologies Pvt. Ltd.
-            </p>
+          <div className="mt-4 pt-4 border-t border-white/8 flex flex-wrap items-center gap-2">
+            <span className="text-xs text-slate-500 mr-1">Global clients:</span>
+            {[
+              { code: "FR", name: "France" },
+              { code: "IT", name: "Italy" },
+              { code: "CA", name: "Canada" },
+              { code: "GB", name: "United Kingdom" },
+              { code: "IN", name: "India" },
+            ].map((c) => (
+              <span key={c.code} className="chip text-xs gap-1.5">
+                <span className="inline-flex items-center justify-center px-1 py-0.5 rounded bg-white/8 text-[9px] font-bold tracking-wider text-slate-300">
+                  {c.code}
+                </span>
+                {c.name}
+              </span>
+            ))}
           </div>
         </motion.div>
 
@@ -83,9 +102,7 @@ export function Experience() {
 
                   {/* Card */}
                   <div className={cn(
-                    "rounded-2xl p-6 border transition-all duration-300 hover:-translate-y-1",
-                    "bg-[rgba(15,23,42,0.8)] backdrop-blur-xl",
-                    "shadow-[0_4px_24px_rgba(0,0,0,0.4)] hover:shadow-[0_16px_48px_rgba(0,0,0,0.5)]",
+                    "glass-card rounded-2xl p-6 border transition-all duration-300 hover:-translate-y-1",
                     colors.border
                   )}>
                     <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">

@@ -50,9 +50,9 @@ export function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
               </span>
-              <span className="text-emerald-300 font-medium">Open to work</span>
+              <span className="text-emerald-300 font-medium">Open to work anywhere</span>
               <span className="text-slate-600">·</span>
-              On-site · Hybrid · Remote
+              On-site · Hybrid · Remote · Relocation
             </span>
           </motion.div>
 
@@ -151,9 +151,15 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Decorative conic ring accent — desktop only, top-right */}
-      <div className="conic-ring hidden lg:block top-[16%] right-[8%] w-[22rem] h-[22rem] opacity-40" />
-      <div className="hidden lg:block absolute top-[16%] right-[8%] w-[22rem] h-[22rem] rounded-full border border-white/5" />
+      {/* Decorative circle accent — desktop only, right side */}
+      <div className="hidden lg:block absolute top-[16%] right-[8%] w-[22rem] h-[22rem] pointer-events-none">
+        {/* Soft glow */}
+        <div className="absolute inset-8 rounded-full bg-[radial-gradient(circle,rgba(79,140,255,0.12),transparent_70%)] blur-2xl" />
+        {/* Outer ring — theme aware */}
+        <div className="absolute inset-0 rounded-full border border-slate-400/15" />
+        {/* Inner ring */}
+        <div className="absolute inset-[3.5rem] rounded-full border border-slate-400/10" />
+      </div>
 
       {/* Scroll cue */}
       <motion.div
