@@ -13,6 +13,7 @@ export function Navbar() {
   const [activeSection, setActiveSection] = useState("");
   const [mobileOpen, setMobileOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
+  const [logoImgError, setLogoImgError] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -76,8 +77,18 @@ export function Navbar() {
               className="flex items-center gap-2 group"
               whileHover={{ scale: 1.02 }}
             >
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm font-bold shadow-lg group-hover:shadow-blue-500/30 transition-shadow duration-300">
-                S
+              <div className="relative w-8 h-8 rounded-lg overflow-hidden bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm font-bold shadow-lg group-hover:shadow-blue-500/30 transition-shadow duration-300">
+                {logoImgError ? (
+                  <span>S</span>
+                ) : (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src="/profile.jpg"
+                    alt="Satish Chaudhary"
+                    className="w-full h-full object-cover"
+                    onError={() => setLogoImgError(true)}
+                  />
+                )}
               </div>
               <span className="text-white font-semibold text-sm tracking-wide hidden sm:block">
                 Satish<span className="gradient-text">.</span>

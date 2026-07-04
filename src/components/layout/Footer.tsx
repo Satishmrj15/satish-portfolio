@@ -1,10 +1,12 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useState } from "react";
 import { personalInfo, navLinks } from "@/lib/data";
 import { Mail, Link2, ExternalLink, Heart } from "lucide-react";
 
 export function Footer() {
+  const [logoImgError, setLogoImgError] = useState(false);
+
   const scrollTo = (href: string) => {
     document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
   };
@@ -19,8 +21,18 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm font-bold">
-                S
+              <div className="relative w-8 h-8 rounded-lg overflow-hidden bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm font-bold">
+                {logoImgError ? (
+                  <span>S</span>
+                ) : (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src="/profile.jpg"
+                    alt="Satish Chaudhary"
+                    className="w-full h-full object-cover"
+                    onError={() => setLogoImgError(true)}
+                  />
+                )}
               </div>
               <span className="text-white font-semibold">Satish Chaudhary</span>
             </div>

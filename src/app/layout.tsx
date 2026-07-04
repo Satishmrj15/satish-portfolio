@@ -20,8 +20,15 @@ const siteUrl = "https://satishchaudhary.dev";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Satish Chaudhary — AI Full Stack Engineer",
+    default: "Satish Chaudhary | AI Full Stack Engineer",
     template: "%s | Satish Chaudhary",
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.png", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: "/favicon.png",
   },
   description:
     "Senior Full Stack Engineer with 5+ years building production web apps in real estate, healthcare & agri-tech. Expert in Laravel, Node.js, React, and AI integrations (OpenAI, Gemini, Claude). Open to on-site, hybrid & remote roles.",
@@ -93,8 +100,6 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        <link rel="icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta name="theme-color" content="#070d1a" />
         {/* Light-mode overrides injected raw so they bypass Tailwind/PostCSS
             tree-shaking of escaped utility selectors. */}

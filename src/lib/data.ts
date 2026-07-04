@@ -12,7 +12,7 @@ export const personalInfo = {
   phone: "+91 8318880609",
   availability: "Immediate",
   noticePeriod: "15 Days",
-  resumeUrl: "/resume/Satish_Kumar_Laravel_FullStack.pdf",
+  resumeUrl: "/resume/Satish_Kumar_FullStack_Engineer.pdf",
 };
 
 export const skills = {

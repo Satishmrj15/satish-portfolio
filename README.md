@@ -1,97 +1,90 @@
-﻿# Satish Chaudhary — Developer Portfolio
+# Satish Chaudhary — Developer Portfolio
 
-A world-class, premium developer portfolio built with Next.js 15, TypeScript, Tailwind CSS, and Framer Motion.
+A modern, animated developer portfolio built with **Next.js 16**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion** — featuring light/dark mode, an AI-themed hero, and real client projects.
 
-## Tech Stack
+🔗 **Live:** [satish-portfolio-lilac.vercel.app](https://satish-portfolio-lilac.vercel.app)
 
-- **Framework**: Next.js 15 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS v4
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-- **Font**: Geist (Vercel)
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-12-black?logo=framer)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
-## Features
+---
 
-- Custom animated cursor with glow ring
-- Particle background (canvas)
-- Typing animation (multi-word)
-- Floating glassmorphism navbar + active section detection
-- Command palette (Ctrl+K / Cmd+K)
-- Project filtering by category
-- Animated skill progress bars (IntersectionObserver)
-- Animated number counters
-- Timeline experience section with promotions highlighted
-- AI integration showcase (OpenAI, Gemini, Claude)
-- Testimonials section
-- Contact section with copy-email
-- SEO: metadata, OpenGraph, Twitter card, JSON-LD, sitemap, robots
-- Fully responsive (mobile-first)
+## ✨ Features
 
-## Project Structure
+- 🌗 **Light / Dark mode** toggle (next-themes)
+- 🎨 AI-themed hero with aurora glows & subtle motion
+- ⌨️ **Command palette** (`Ctrl/Cmd + K`) for quick navigation
+- 🧭 Glassmorphism navbar with active-section detection
+- 🗂️ Project filtering by category
+- 📊 Animated skill bars & number counters (IntersectionObserver)
+- 🕒 Timeline experience section with promotions highlighted
+- 🤖 AI integrations showcase (OpenAI · Gemini · Claude)
+- 🌍 Global clients & achievements section
+- 🔍 Full SEO: metadata, OpenGraph, Twitter card, JSON-LD, sitemap & robots
+- 📱 Fully responsive (mobile-first)
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 (`@theme`) |
+| Animations | Framer Motion |
+| Theme | next-themes |
+| Icons | Lucide React |
+| Font | Geist (Vercel) |
+| Deploy | Vercel |
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Run the dev server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view it.
+
+---
+
+## 📁 Project Structure
 
 ```
 src/
-  app/
-    layout.tsx         - Root layout + SEO metadata
-    page.tsx           - Main page composition
-    globals.css        - Global styles, CSS variables, animations
-    sitemap.ts
-    robots.ts
-  components/
-    layout/
-      Navbar.tsx
-      Footer.tsx
-      CustomCursor.tsx
-      ParticleBackground.tsx
-      CommandPalette.tsx
-    sections/
-      Hero.tsx
-      About.tsx
-      Experience.tsx
-      Projects.tsx
-      AISection.tsx
-      Skills.tsx
-      Achievements.tsx
-      Testimonials.tsx
-      Contact.tsx
-    ui/
-      SectionHeading.tsx
-      GlassCard.tsx
-      Badge.tsx
-      AnimatedCounter.tsx
-      TypingAnimation.tsx
-  lib/
-    data.ts            - All portfolio content
-    utils.ts
-public/
-  resume/
-    Satish_Kumar_Laravel_FullStack.pdf
+├── app/                 # Layout, page, global CSS, SEO (sitemap, robots)
+├── components/
+│   ├── layout/          # Navbar, Footer, ThemeToggle, CommandPalette, cursor
+│   ├── sections/        # Hero, About, Experience, Projects, AI, Skills, etc.
+│   ├── providers/       # ThemeProvider
+│   └── ui/              # Reusable UI (SectionHeading, GlassCard, etc.)
+└── lib/                 # data.ts (all content) + utils.ts
 ```
 
-## Getting Started
+All portfolio content lives in **`src/lib/data.ts`** — update `personalInfo`, `skills`, `experience`, `projects`, etc.
 
-```bash
-npm install
-npm run dev
-```
+---
 
-Open http://localhost:3000
+## 📬 Contact
 
-## Deployment (Vercel)
+- **Portfolio:** [satish-portfolio-lilac.vercel.app](https://satish-portfolio-lilac.vercel.app)
+- **LinkedIn:** [satish-chaudhary](https://linkedin.com/in/satish-chaudhary-4114671aa)
+- **Email:** satishmrj15@gmail.com
 
-1. Push to GitHub
-2. Import project on vercel.com
-3. Deploy — zero config needed for Next.js
+---
 
-## Customization
+## 📄 License
 
-All content is in `src/lib/data.ts`. Update personalInfo, skills, experience, projects, etc.
-
-## Resume
-
-Replace `public/resume/Satish_Kumar_Laravel_FullStack.pdf` with your actual PDF.
-
-## OG Image
-
-Add `public/og-image.png` (1200x630px) for social preview cards.
+MIT © Satish Chaudhary
