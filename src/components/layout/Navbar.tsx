@@ -53,8 +53,17 @@ export function Navbar() {
   }, []);
 
   const scrollTo = (href: string) => {
-    document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
+    // Close the mobile menu first, then scroll on the next frame so the
+    // collapsing menu doesn't cancel the scroll on mobile browsers.
     setMobileOpen(false);
+    const el = document.querySelector(href);
+    if (!el) return;
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        const top = el.getBoundingClientRect().top + window.scrollY - 80;
+        window.scrollTo({ top, behavior: "smooth" });
+      }, 60);
+    });
   };
 
   return (

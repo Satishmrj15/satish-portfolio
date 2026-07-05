@@ -60,6 +60,8 @@ export const skills = {
     { name: "Stripe", level: 88 },
     { name: "PayPal", level: 85 },
     { name: "Algolia", level: 84 },
+    { name: "Meta Lead Ads / Webhooks", level: 85 },
+    { name: "Google Tag Manager / GA4", level: 84 },
     { name: "Google Maps API", level: 82 },
     { name: "Socket.io", level: 85 },
     { name: "Twilio / SMS", level: 80 },
@@ -71,7 +73,8 @@ export const skillTags = [
   "Inertia.js", "JavaScript", "TypeScript", "MongoDB", "MySQL", "PostgreSQL",
   "Redis", "AWS", "Docker", "Nginx", "GitHub Actions", "Jenkins", "REST APIs",
   "GraphQL", "WebSockets", "Socket.io", "CI/CD", "Stripe", "PayPal", "Algolia",
-  "OpenAI", "Gemini", "Claude", "AI Agents", "RAG", "Prompt Engineering",
+  "Meta Lead Ads", "Facebook Graph API", "Webhooks", "Google Tag Manager", "GA4",
+  "Consent Mode", "OpenAI", "Gemini", "Claude", "AI Agents", "RAG", "Prompt Engineering",
 ];
 
 export const experience = [
@@ -143,8 +146,8 @@ export const projects = [
     description:
       "A production real estate CRM for agencies and advisors — property & listing management, map-based browsing, appointment scheduling, lead tracking, media galleries, and full multilingual support.",
     longDescription:
-      "A real estate CRM built with Laravel and Vue (Inertia.js). It covers property and listing management, map-based property browsing, appointment scheduling, lead tracking, media galleries, role & permission management, activity logging, automated backups, and multilingual content — engineered for agencies and their advisors.",
-    tech: ["Laravel", "Vue.js", "Inertia.js", "MySQL", "Google Maps", "Spatie", "Tailwind CSS"],
+      "A real estate CRM built with Laravel and Vue (Inertia.js). It covers property and listing management, map-based property browsing, appointment scheduling, lead tracking, media galleries, role & permission management, activity logging, automated backups, and multilingual content. I also built a Meta (Facebook) Lead Ads webhook that verifies signatures, pulls leads via the Graph API, captures campaign/adset/ad attribution, and auto-creates leads, customers, tasks and welcome emails — engineered for agencies and their advisors.",
+    tech: ["Laravel", "Vue.js", "Inertia.js", "MySQL", "Meta Lead Ads", "Graph API", "Google Maps", "Spatie", "Tailwind CSS"],
     category: "CRM / Real Estate",
     status: "Live",
     liveUrl: "#",
@@ -152,15 +155,16 @@ export const projects = [
     color: "blue",
     stats: [
       { label: "Domain", value: "Real Estate" },
-      { label: "Frontend", value: "Vue + Inertia" },
+      { label: "Lead Source", value: "Meta Ads" },
       { label: "Client", value: "France" },
     ],
     features: [
+      "Meta Lead Ads Webhook (auto-capture)",
+      "Campaign / Adset / Ad Attribution",
       "Property & Listing Management",
       "Map-Based Property Browsing",
       "Appointment Scheduling",
-      "Lead Tracking",
-      "Media Galleries",
+      "Lead Tracking & Automation",
       "Roles & Permissions",
       "Activity Logging + Backups",
       "Multilingual (i18n)",

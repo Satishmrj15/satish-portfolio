@@ -123,8 +123,8 @@ export function Projects() {
 
                   <div className="p-6">
                     {/* Top row */}
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
+                    <div className="flex items-start justify-between gap-3 mb-4">
+                      <div className="min-w-0">
                         <div className="flex items-center gap-2 mb-1 flex-wrap">
                           <h3 className="text-white font-bold text-xl">{project.title}</h3>
                           {project.featured && (
@@ -137,17 +137,24 @@ export function Projects() {
                         {project.client && (
                           <div className="mt-2 flex items-center gap-1.5 text-[11px] font-medium text-slate-400">
                             {project.countryCode && (
-                              <span className="inline-flex items-center justify-center px-1.5 py-0.5 rounded bg-white/6 border border-white/10 text-[9px] font-bold tracking-wider text-slate-300">
-                                {project.countryCode}
-                              </span>
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img
+                                src={`https://flagcdn.com/24x18/${project.countryCode.toLowerCase()}.png`}
+                                srcSet={`https://flagcdn.com/48x36/${project.countryCode.toLowerCase()}.png 2x`}
+                                width={16}
+                                height={12}
+                                alt={project.countryCode}
+                                className="rounded-[2px] border border-white/10"
+                                loading="lazy"
+                              />
                             )}
                             <span>{project.country ? `${project.client} · ${project.country}` : project.client}</span>
                           </div>
                         )}
                       </div>
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center gap-2 flex-shrink-0">
                         <span className={cn(
-                          "px-2 py-0.5 rounded-full text-[10px] font-semibold",
+                          "inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-full text-[10px] font-semibold",
                           project.status === "Live" ? "badge-green" : "badge-blue"
                         )}>
                           {project.status === "Live" && <span className="inline-block w-1.5 h-1.5 rounded-full bg-green-400 mr-1 animate-pulse" />}

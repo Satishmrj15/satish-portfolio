@@ -30,11 +30,8 @@ function SkillBar({ name, level, color, delay }: { name: string; level: number; 
 
   return (
     <div ref={ref} className="space-y-1.5">
-      <div className="flex justify-between items-center">
-        <span className="text-sm text-slate-300 font-medium">{name}</span>
-        <span className={cn("text-xs font-semibold", c.text)}>{level}%</span>
-      </div>
-      <div className="h-1.5 bg-white/6 rounded-full overflow-hidden">
+      <span className="text-sm text-slate-300 font-medium">{name}</span>
+      <div className="h-1 bg-white/6 rounded-full overflow-hidden">
         <motion.div
           initial={{ width: 0 }}
           animate={inView ? { width: `${level}%` } : { width: 0 }}

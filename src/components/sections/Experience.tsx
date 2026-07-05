@@ -68,9 +68,16 @@ export function Experience() {
               { code: "IN", name: "India" },
             ].map((c) => (
               <span key={c.code} className="chip text-xs gap-1.5">
-                <span className="inline-flex items-center justify-center px-1 py-0.5 rounded bg-white/8 text-[9px] font-bold tracking-wider text-slate-300">
-                  {c.code}
-                </span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`https://flagcdn.com/24x18/${c.code.toLowerCase()}.png`}
+                  srcSet={`https://flagcdn.com/48x36/${c.code.toLowerCase()}.png 2x`}
+                  width={16}
+                  height={12}
+                  alt={c.name}
+                  className="rounded-[2px] border border-white/10"
+                  loading="lazy"
+                />
                 {c.name}
               </span>
             ))}
