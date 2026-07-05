@@ -65,7 +65,7 @@ export function Navbar() {
         transition={{ duration: 0.6, ease: "easeOut" }}
         className={cn(
           "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-          scrolled ? "glass-nav py-3 shadow-xl" : "py-5"
+          scrolled || mobileOpen ? "glass-nav py-3 shadow-xl" : "py-5"
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -90,7 +90,7 @@ export function Navbar() {
                   />
                 )}
               </div>
-              <span className="text-white font-semibold text-sm tracking-wide hidden sm:block">
+              <span className="text-white font-semibold text-sm tracking-wide">
                 Satish<span className="gradient-text">.</span>
               </span>
             </motion.a>
@@ -167,7 +167,7 @@ export function Navbar() {
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
               transition={{ duration: 0.25 }}
-              className="md:hidden glass-nav border-t border-white/6 mt-2"
+              className="md:hidden bg-[#060a14] border-t border-white/6 mt-2 shadow-2xl"
             >
               <div className="px-4 py-4 space-y-1">
                 {navLinks.map((link) => (
