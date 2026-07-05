@@ -29,8 +29,8 @@ const highlights = [
   },
   {
     icon: <Shield size={20} />,
-    title: "Secure APIs",
-    desc: "Laravel Sanctum, JWT, RBAC and secure REST API architectures",
+    title: "Backend & APIs",
+    desc: "Laravel & Node.js/Express — JWT, RBAC, WebSockets & secure REST API architectures",
     color: "green",
   },
 ];
@@ -80,10 +80,12 @@ export function About() {
                 Every product I've built is in active use by real users.
               </p>
               <p>
-                My core expertise is in <span className="text-white font-medium">Laravel & PHP</span> for robust
-                backend systems, paired with <span className="text-white font-medium">React.js / Next.js</span> for
-                modern frontend experiences. I architect multi-tenant SaaS platforms with database-per-tenant
-                isolation, complex RBAC systems, and Stripe-based billing.
+                My core expertise spans two full-stack ecosystems —
+                <span className="text-white font-medium"> Laravel & PHP</span> and
+                <span className="text-white font-medium"> Node.js & Express</span> for robust backend systems,
+                paired with <span className="text-white font-medium">React.js / Next.js / Vue.js</span> on the
+                frontend. I architect multi-tenant SaaS platforms with database-per-tenant isolation,
+                complex RBAC systems, real-time APIs, and Stripe-based billing.
               </p>
               <p>
                 What sets me apart is my production experience integrating

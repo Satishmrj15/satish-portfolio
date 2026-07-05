@@ -7,7 +7,7 @@ export const personalInfo = {
   openTo: "Anywhere · On-site · Hybrid · Remote",
   email: "satishmrj15@gmail.com",
   linkedin: "https://linkedin.com/in/satish-chaudhary-4114671aa",
-  github: "#",
+  github: "https://github.com/Satishmrj15",
   whatsapp: "https://wa.me/918318880609",
   phone: "+91 8318880609",
   availability: "Immediate",
