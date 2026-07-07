@@ -7,6 +7,7 @@ import { Experience } from "@/components/sections/Experience";
 import { Projects } from "@/components/sections/Projects";
 import { AISection } from "@/components/sections/AISection";
 import { Skills } from "@/components/sections/Skills";
+import { Certifications } from "@/components/sections/Certifications";
 import { Achievements } from "@/components/sections/Achievements";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Contact } from "@/components/sections/Contact";
@@ -23,6 +24,7 @@ export default function Home() {
         <Projects />
         <AISection />
         <Skills />
+        <Certifications />
         <Achievements />
         <Testimonials />
         <Contact />

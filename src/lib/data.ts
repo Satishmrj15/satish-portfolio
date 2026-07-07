@@ -489,6 +489,43 @@ export const achievements = [
   { value: 3, suffix: "", label: "AI Providers Integrated", icon: "brain" },
 ];
 
+export const certifications = [
+  {
+    name: "Claude with the Anthropic API",
+    issuer: "Anthropic Academy",
+    logo: "anthropic",
+    date: "2026",
+    credentialUrl: "https://verify.skilljar.com/c/jyrpyrq6h8ww",
+    fileUrl: "/resume/Satish_Kumar_Anthropic_Claude_API_Certificate.pdf",
+    color: "orange",
+    skills: [
+      "Claude API Fundamentals",
+      "Prompt Engineering",
+      "Tool Use with Claude",
+      "RAG & Agentic Search",
+      "Model Context Protocol (MCP)",
+      "Agents & Workflows",
+    ],
+  },
+  {
+    name: "Cybersecurity & Networking Track",
+    issuer: "Cisco Networking Academy",
+    logo: "cisco",
+    date: "2025",
+    credentialUrl: "",
+    fileUrl: "/resume/Satish_Kumar_Cisco_Cyber_Security_certificate.pdf",
+    color: "cyan",
+    skills: [
+      "Introduction to Cybersecurity",
+      "Network Defense",
+      "Cyber Threat Management",
+      "Endpoint Security",
+      "Networking Basics",
+      "Networking Devices & Initial Configuration",
+    ],
+  },
+];
+
 export const testimonials = [
   {
     type: "testimonial",
@@ -497,7 +534,7 @@ export const testimonials = [
     company: "IFN Group",
     avatar: "IR",
     content:
-      "Satish built and delivered two platforms for us end-to-end — a wedding services marketplace and our business web platform. He owns the work from database to UI, communicates clearly, and ships reliably. A dependable full-stack partner.",
+      "I had an excellent experience working with Satish. He is highly skilled, professional, and understands project requirements very well. He developed my JasnKro marketplace platform with great attention to detail and always responded quickly to my feedback and requested changes. His work quality, communication, and problem-solving skills are outstanding — he consistently delivered features on time and provided valuable technical suggestions to improve the project. I highly recommend Satish to anyone looking for a reliable and experienced web/app developer.",
     rating: 5,
     color: "purple",
   },
@@ -527,5 +564,6 @@ export const navLinks = [
   { label: "Projects", href: "#projects" },
   { label: "AI", href: "#ai" },
   { label: "Skills", href: "#skills" },
+  { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
